@@ -37,21 +37,22 @@ The repository is already initialised for GitHub Pages:
 
 - Repo: `kash117117/kash117117.github.io`
 - Live URL: `https://kash117117.github.io/`
-- Workflow: `.github/workflows/pages.yml` deploys `index.html` + `assets/` on every
-  push to `main`.
+- Source: **Deploy from a branch → `main` → `/ (root)`**
 
-First push:
+Publishing is just a push:
 
 ```bash
-git push -u origin main
+git add -A
+git commit -m "Update portfolio"
+git push
 ```
 
-If Pages was not enabled automatically by the workflow, open the repository's
-**Settings → Pages** and set **Source** to **GitHub Actions**, then re-run the
-workflow. If you would rather use the simpler branch deployment, set **Source**
-to **Deploy from a branch → main → / (root)** and delete the workflow.
+GitHub Pages rebuilds the site on every push to `main`, usually within a minute.
+There is no workflow, no build command, no output directory and no dependencies —
+the `.nojekyll` file makes Pages serve the folder exactly as committed.
 
-No build command, no output directory, no dependencies.
+To confirm the deployment, open the repository's **Actions** tab and look at the
+`pages build and deployment` run, or just reload the live URL.
 
 ## Editing content
 
