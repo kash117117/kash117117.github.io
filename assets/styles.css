@@ -449,7 +449,7 @@ body.nav-open .nav-toggle span:nth-child(2) { top: 20px; transform: rotate(-45de
   letter-spacing: -0.04em;
   line-height: 1.04;
   margin-bottom: 22px;
-  max-width: 15ch;
+  max-width: 100%;
 }
 
 .hl {
