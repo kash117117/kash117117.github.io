@@ -35,8 +35,8 @@ Then visit `http://localhost:8080`.
 
 The repository is already initialised for GitHub Pages:
 
-- Repo: `kash117117/portfolio`
-- Live URL: `https://kash117117.github.io/portfolio/`
+- Repo: `kash117117/kash117117.github.io`
+- Live URL: `https://kash117117.github.io/`
 - Workflow: `.github/workflows/pages.yml` deploys `index.html` + `assets/` on every
   push to `main`.
 
