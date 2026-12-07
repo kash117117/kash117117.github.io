@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Kashan Nazim — Mechanical Engineer · Robotics & AI</title>
+  <meta name="description" content="Engineering portfolio of Muhammad Kashan Nazim: mechanical engineering, generative 3D geometry, computer vision, TinyML, and industrial process optimization." />
+  <meta name="author" content="Muhammad Kashan Nazim" />
+  <meta property="og:title" content="Muhammad Kashan Nazim — Mechanical Engineer · Robotics & AI" />
+  <meta property="og:description" content="From thermodynamic balances to learned 3D geometry. Selected engineering work across AI, CAD, edge computing, and industrial systems." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0f12" />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Kashan Nazim",
+    "jobTitle": "Mechanical Engineer / Robotics & AI Engineer",
+    "email": "mailto:kashan.nazim6@gmail.com",
+    "url": "https://github.com/kash117117",
+    "sameAs": ["https://github.com/kash117117", "https://www.linkedin.com/in/kashannazim/"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "The Pennsylvania State University" },
+      { "@type": "CollegeOrUniversity", "name": "National University of Sciences and Technology (NUST)" }
+    ],
+    "knowsAbout": ["Mechanical Engineering", "Generative AI", "3D Geometry Processing", "Computer Vision", "TinyML", "Thermodynamics", "Lean Six Sigma"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <noscript>
+    <style>
+      .js .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Kashan Nazim — home">
+        <span class="brand-mark" aria-hidden="true">KN</span>
+        <span class="brand-text">
+          <strong>M. Kashan Nazim</strong>
+          <small>Mechanical · Robotics &amp; AI</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#profile">Profile</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="pulse" aria-hidden="true"></span>
+            Islamabad, Pakistan <span class="sep">/</span> MSc Robotics &amp; AI · NUST
+          </p>
+
+          <h1 class="reveal">
+            From thermodynamic balances to <span class="hl">learned 3D geometry.</span>
+          </h1>
+
+          <p class="lede reveal">
+            I'm Muhammad Kashan Nazim — a mechanical engineer who studied at Penn State, and now building
+            intelligent systems at the intersection of <strong>geometry, machine learning, and
+            industrial operations</strong>. Currently at NCAI's Deep Learning Lab.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#work">View engineering work <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <ul class="hero-facts reveal" aria-label="Quick facts">
+            <li><span>BSc</span> Mechanical Engineering, Penn State</li>
+            <li><span>MSc</span> Robotics &amp; AI, NUST</li>
+            <li><span>Focus</span> Generative manufacturing · Edge AI</li>
+          </ul>
+        </div>
+
+        <aside class="schematic reveal" aria-label="Engineering pipeline schematic">
+          <div class="schematic-head">
+            <span class="mono">FIG. 01 — GEOMETRY PIPELINE</span>
+            <span class="status"><i></i> ACTIVE</span>
+          </div>
+
+          <svg class="schematic-svg" viewBox="0 0 520 370" role="img" aria-labelledby="fig1-title fig1-desc">
+            <title id="fig1-title">3D mesh to depth map pipeline</title>
+            <desc id="fig1-desc">A mechanical bracket is aligned with an oriented bounding box, raycast from above, and converted into a high-resolution depth map.</desc>
+            <defs>
+              <linearGradient id="depthGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f5b544" />
+                <stop offset="0.45" stop-color="#53d7c1" />
+                <stop offset="1" stop-color="#1f7a8c" />
+              </linearGradient>
+              <pattern id="heroGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+                <path d="M26 0H0V26" fill="none" stroke="rgba(148,163,184,.12)" stroke-width="1" />
+              </pattern>
+              <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+
+            <rect width="520" height="370" fill="url(#heroGrid)" opacity=".55" />
+
+            <!-- part -->
+            <g class="fig-part">
+              <path d="M88 214 L158 178 L232 214 L162 250 Z" fill="rgba(83,215,193,.07)" stroke="#53d7c1" stroke-width="1.4" />
+              <path d="M88 214 L88 252 L162 288 L162 250 Z" fill="rgba(83,215,193,.04)" stroke="#53d7c1" stroke-width="1.2" />
+              <path d="M232 214 L232 252 L162 288 L162 250 Z" fill="rgba(83,215,193,.02)" stroke="#53d7c1" stroke-width="1.2" />
+              <path d="M112 222 L138 235 L138 266 L112 253 Z" fill="rgba(10,15,18,.7)" stroke="rgba(83,215,193,.55)" stroke-width="1" />
+              <circle cx="188" cy="239" r="9" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.65)" stroke-width="1" />
+            </g>
+
+            <!-- OBB -->
+            <path d="M82 210 L158 170 L238 210 L162 250 Z" fill="none" stroke="#f5b544" stroke-width="1" stroke-dasharray="5 5" opacity=".8" />
+            <path d="M82 210 L82 248 M238 210 L238 248 M162 250 L162 288" stroke="#f5b544" stroke-width="1" stroke-dasharray="3 4" opacity=".55" />
+
+            <!-- rays -->
+            <g stroke="#53d7c1" stroke-width=".8" opacity=".5">
+              <path d="M112 64 L112 176" /><path d="M137 64 L137 172" /><path d="M162 64 L162 168" />
+              <path d="M187 64 L187 166" /><path d="M212 64 L212 168" /><path d="M232 64 L232 174" />
+            </g>
+            <g fill="#53d7c1" opacity=".9">
+              <circle cx="112" cy="176" r="2" /><circle cx="137" cy="172" r="2" /><circle cx="162" cy="168" r="2" />
+              <circle cx="187" cy="166" r="2" /><circle cx="212" cy="168" r="2" /><circle cx="232" cy="174" r="2" />
+            </g>
+            <text x="86" y="54" class="svg-label">RAYCAST</text>
+            <path d="M88 58 L76 58 L76 168" stroke="rgba(83,215,193,.4)" stroke-width=".8" fill="none" />
+
+            <!-- arrow -->
+            <path d="M264 182 L312 182" stroke="rgba(230,237,243,.35)" stroke-width="1.2" />
+            <path d="M304 176 L312 182 L304 188" fill="none" stroke="rgba(230,237,243,.55)" stroke-width="1.2" />
+            <text x="266" y="172" class="svg-label">PROJECT</text>
+
+            <!-- depth map -->
+            <g class="fig-depth">
+              <rect x="328" y="124" width="150" height="150" fill="#0b1518" stroke="rgba(83,215,193,.5)" stroke-width="1" />
+              <rect x="328" y="124" width="150" height="150" fill="url(#depthGrad)" opacity=".22" />
+              <g stroke="rgba(83,215,193,.18)" stroke-width=".7">
+                <path d="M328 149 H478 M328 174 H478 M328 199 H478 M328 224 H478 M328 249 H478" />
+                <path d="M353 124 V274 M378 124 V274 M403 124 V274 M428 124 V274 M453 124 V274" />
+              </g>
+              <path d="M352 196 Q378 160 404 188 T456 178" fill="none" stroke="#f5b544" stroke-width="1.6" filter="url(#glow)" />
+              <path d="M352 224 Q392 200 420 226 T458 214" fill="none" stroke="#53d7c1" stroke-width="1.4" />
+              <text x="328" y="298" class="svg-label">H = 512 × 512</text>
+              <text x="416" y="298" class="svg-label">TOP VIEW</text>
+            </g>
+
+            <g class="svg-notes">
+              <text x="30" y="330">INPUT / STL · STEP</text>
+              <text x="216" y="330">ALIGN / OBB</text>
+              <text x="400" y="330">OUTPUT / DEPTH</text>
+              <path d="M30 338 H120 M216 338 H292 M400 338 H478" stroke="rgba(148,163,184,.25)" stroke-width=".8" />
+            </g>
+
+            <line x1="0" y1="96" x2="520" y2="96" stroke="rgba(148,163,184,.16)" stroke-width="1" stroke-dasharray="2 6" />
+          </svg>
+
+          <div class="schematic-foot">
+            <span class="mono">trimesh · NumPy · SciPy</span>
+            <span class="mono">NCAI / DEEP LEARNING LAB</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <dl class="stats-strip reveal">
+          <div>
+            <dt>Steam on cane</dt>
+            <dd><span>44</span>→<span>38</span>%</dd>
+            <p>8,200 TCD sugar mill</p>
+          </div>
+          <div>
+            <dt>Steam economy</dt>
+            <dd><span>1.88</span>→<span>2.20</span></dd>
+            <p>kg water / kg steam</p>
+          </div>
+          <div>
+            <dt>Fiber deployment</dt>
+            <dd><span>500</span>k</dd>
+            <p>FTTH lines coordinated</p>
+          </div>
+          <div>
+            <dt>Edge inference</dt>
+            <dd><span>6</span> ms</dd>
+            <p>31.2 KB TinyML model</p>
+          </div>
+          <div>
+            <dt>Keypoint dataset</dt>
+            <dd><span>270</span></dd>
+            <p>annotated rack frames</p>
+          </div>
+          <div>
+            <dt>Downtime avoided</dt>
+            <dd><span>$1k</span>/hr</dd>
+            <p>conveyor redesign</p>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= PROFILE ================= -->
+    <section class="section" id="profile">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">01</span>
+          <h2>Profile</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">Engineer · builder · analyst</span>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-copy reveal">
+            <p class="lead">
+              I work where <strong>physical constraints meet computational models</strong> — the
+              space between a CAD file and a manufacturable part, or between a process and its
+              thermodynamic optimum.
+            </p>
+            <p>
+              My mechanical engineering foundation comes from Penn State and seven years of
+              industrial practice: HVAC and utilities at PepsiCo, Lean Six Sigma on automated
+              production lines at British American Tobacco, project controls for a 500k-line fiber
+              rollout at PTCL, and thermal retrofits for an 8,200 TCD sugar mill at Premier Group.
+            </p>
+            <p>
+              Since starting an MSc in Robotics &amp; AI at NUST, I've moved that same systems
+              discipline into software: 3D raycasting and oriented-bounding-box alignment for
+              generative manufacturing, YOLOv8-pose keypoint estimation on factory hardware,
+              INT8-quantized TinyML on a microcontroller, and a CNN-BiLSTM intrusion-detection
+              thesis on NSL-KDD.
+            </p>
+
+            <div class="profile-domains" aria-label="Engineering domains">
+              <span>Mechanical design</span>
+              <span>Thermodynamics</span>
+              <span>Generative AI</span>
+              <span>3D geometry</span>
+              <span>Computer vision</span>
+              <span>Edge AI</span>
+              <span>Lean Six Sigma</span>
+              <span>Project controls</span>
+            </div>
+          </div>
+
+          <div class="principles reveal">
+            <p class="mono principles-title">OPERATING PRINCIPLES</p>
+            <ol>
+              <li>
+                <span class="num">01</span>
+                <div>
+                  <h3>Model the physics first</h3>
+                  <p>A mass balance, a free-body diagram, or a coordinate frame. The model decides whether the result is credible.</p>
+                </div>
+              </li>
+              <li>
+                <span class="num">02</span>
+                <div>
+                  <h3>Measure against a baseline</h3>
+                  <p>Steam on cane, MTBF, validation accuracy, inference latency. Every claim gets a number and a reference.</p>
+                </div>
+              </li>
+              <li>
+                <span class="num">03</span>
+                <div>
+                  <h3>Design for the real constraint</h3>
+                  <p>Tolerance, compute budget, manufacturability, operator time. Elegance that ignores constraints is decoration.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERTISE ================= -->
+    <section class="section section-alt" id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">02</span>
+          <h2>Expertise</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">Tools, methods, and systems</span>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M4 26h24M6 26V12l10-6 10 6v14M11 26v-7h10v7M16 6v5" /></svg>
+            </div>
+            <h3>Mechanical &amp; Thermal</h3>
+            <p>Thermodynamic modelling, mass and energy balances, heat-exchanger retrofits, HVAC and utilities, techno-economic analysis.</p>
+            <ul class="tag-list">
+              <li>Steam economy</li><li>Falling-film evaporators</li><li>HVAC</li><li>CAPEX / ROI</li><li>Preventive maintenance</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="3" /><circle cx="6" cy="8" r="2.2" /><circle cx="26" cy="8" r="2.2" /><circle cx="6" cy="24" r="2.2" /><circle cx="26" cy="24" r="2.2" /><path d="M8 9.5l5.5 4.5M24 9.5L18.5 14M8 22.5l5.5-4.5M24 22.5L18.5 18" /></svg>
+            </div>
+            <h3>AI, ML &amp; Vision</h3>
+            <p>Deep learning for geometry and time-series data; computer vision from annotation through deployment; edge inference under hard memory limits.</p>
+            <ul class="tag-list">
+              <li>Python</li><li>PyTorch</li><li>CNNs · BiLSTM</li><li>Diffusion / GANs</li><li>YOLOv8-pose</li><li>TinyML · INT8</li><li>scikit-learn</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 4l12 7v14l-12 7-12-7V11zM4 11l12 7 12-7M16 18v14" /><path d="M10 7.5l12 7" /></svg>
+            </div>
+            <h3>CAD, Geometry &amp; Simulation</h3>
+            <p>Mesh processing, raycasting, depth-map extraction, NURBS and STEP translation, solid modelling, and finite-element analysis.</p>
+            <ul class="tag-list">
+              <li>trimesh</li><li>pythonocc / OCC</li><li>CADQuery</li><li>NURBS · STEP</li><li>SolidWorks · FEA</li><li>GD&amp;T</li><li>AutoCAD</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M3 25h26M6 25V14M12 25V9M18 25V17M24 25V5" /><path d="M4 9l5-4 5 6 6-7 6 3" /></svg>
+            </div>
+            <h3>Industrial &amp; Delivery</h3>
+            <p>Continuous improvement on the shop floor, project controls for large infrastructure, and low-code automation of operational workflows.</p>
+            <ul class="tag-list">
+              <li>Lean Six Sigma / DMAIC</li><li>Root-cause analysis</li><li>PMO · Gantt</li><li>Stakeholder management</li><li>Zapier · HubSpot</li><li>Clay AI</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="toolchain reveal">
+          <span class="mono">LANGUAGES</span>
+          <p>English <span>fluent</span> · German <span>working knowledge</span> · Urdu <span>native</span></p>
+          <span class="mono">CERTIFICATION</span>
+          <p>Geometric Dimensioning &amp; Tolerancing</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">03</span>
+          <h2>Experience</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">2018 — present</span>
+        </div>
+
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2026 — now</span>
+              <span class="job-place">Islamabad, PK</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Deep Learning Lab Intern</h3>
+                <span class="job-org">National Center of Artificial Intelligence (NCAI)</span>
+              </div>
+              <p class="job-scope">Automated 3D geometry processing and depth-map extraction for generative manufacturing datasets.</p>
+              <ul class="job-list">
+                <li>Engineered a Python / trimesh raycasting pipeline that extracts high-resolution top and bottom depth maps from complex mechanical meshes.</li>
+                <li>Implemented oriented bounding box (OBB) alignment that normalizes asymmetric parts while preserving physical aspect ratios.</li>
+                <li>Built NumPy / SciPy filtering protocols that remove digital noise while holding 90° mechanical tolerances, and a 2D→3D reconstruction path that writes watertight OBJ surfaces.</li>
+                <li>Prepared PartABC STEP→NURBS data for the NURBGen text-to-CAD framework; annotated 270 rack images across 16 keypoints and trained a YOLOv8-pose model through two labeling rounds.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>Python</li><li>trimesh</li><li>pythonocc</li><li>YOLOv8-pose</li><li>SciPy</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2023 — now</span>
+              <span class="job-place">Remote</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Business Operations Specialist</h3>
+                <span class="job-org">TalentPop</span>
+              </div>
+              <p class="job-scope">Cross-departmental data architecture and low-code automation for revenue operations.</p>
+              <ul class="job-list">
+                <li>Engineered data flows linking sales and cyber-security teams, removing redundant engineering handoffs through low-code automation.</li>
+                <li>Built analytics dashboards and routing logic to monitor operational KPIs and expose process friction.</li>
+                <li>Scaled outbound prospecting with Clay AI waterfall enrichment and AI-assisted web scraping.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>Zapier</li><li>HubSpot</li><li>Clay AI</li><li>Analytics</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2023</span>
+              <span class="job-place">Islamabad, PK</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Project Management Office — FTTH</h3>
+                <span class="job-org">PTCL</span>
+              </div>
+              <p class="job-scope">Deployment of 500,000 optic-fiber lines from ISP to clients across Pakistan.</p>
+              <ul class="job-list">
+                <li>Monitored installation progress and mapped resource scheduling and critical-path dependencies with Gantt charts.</li>
+                <li>Produced data-driven KPI reports for project leadership and installation teams.</li>
+                <li>Developed the change and communications plan, stakeholder matrix, and impact assessments; negotiated with critical stakeholders to keep the rollout on track.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>Project controls</li><li>Gantt</li><li>Stakeholders</li><li>FTTH</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2021 — 2022</span>
+              <span class="job-place">Pakistan</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Assistant Manager — Electrical &amp; Utilities</h3>
+                <span class="job-org">PepsiCo</span>
+              </div>
+              <p class="job-scope">HVAC maintenance, solar delivery, and factory energy monitoring.</p>
+              <ul class="job-list">
+                <li>Led a four-engineer HVAC team installing, servicing, and maintaining air-conditioning and chiller units; owned the maintenance records and spare-parts inventory.</li>
+                <li>Spearheaded a pipe-insulation retrofit that improved cooling efficiency and reduced energy cost.</li>
+                <li>Executed a 15 kW solar installation under the PEP+ savings initiative and maintained preventive maintenance on generators, diesel tanks, and air- and water-cooled chillers.</li>
+                <li>Received the Department Excellence Award from the PepsiCo AMESA CEO.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>HVAC</li><li>Solar</li><li>Energy monitoring</li><li>Maintenance</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2020 — 2021</span>
+              <span class="job-place">Pakistan</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Process Lead Engineer</h3>
+                <span class="job-org">British American Tobacco</span>
+              </div>
+              <p class="job-scope">Lean Six Sigma and continuous improvement on automated production lines.</p>
+              <ul class="job-list">
+                <li>Applied DMAIC, 5-Why, fishbone, and PDCA to top-loss analysis on the shop floor.</li>
+                <li>Improved mean time between failure by 45 minutes and equipment efficiency by 1.5% through new centerlines and preventive-maintenance procedures.</li>
+                <li>Owned the centerline, changeover, and change-management daily management systems; trained equipment owners on component-level inspection.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>DMAIC</li><li>Root cause</li><li>TPM</li><li>KPI improvement</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2019</span>
+              <span class="job-place">Pennsylvania, USA</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Capstone Design Engineer</h3>
+                <span class="job-org">PMG-Pennsylvania</span>
+              </div>
+              <p class="job-scope">Reliability redesign of an automatic conveyor belt system.</p>
+              <ul class="job-list">
+                <li>Improved fatigue life of conveyor components through SolidWorks finite-element analysis and redesigned the motor key/shaft connection.</li>
+                <li>Built a criticality-ranked bill of materials and risk analysis so the client could stock components before a belt failure.</li>
+                <li>Reduced machine-failure downtime from days to hours — an estimated $1,000 per hour saved.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>SolidWorks</li><li>FEA</li><li>BOM</li><li>Risk analysis</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-date">2018</span>
+              <span class="job-place">Pakistan</span>
+            </div>
+            <div class="job-body">
+              <div class="job-head">
+                <h3>Plant Engineering Intern</h3>
+                <span class="job-org">Toyota Motors</span>
+              </div>
+              <p class="job-scope">Installation of a pre-engineered building for car bodyshell storage.</p>
+              <ul class="job-list">
+                <li>Supported construction of the pre-engineered building, prepared its bill of materials, and executed assembly-line track installation.</li>
+                <li>Built technical and financial comparisons of construction specifications and negotiated supplier pricing.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>Plant engineering</li><li>BOM</li><li>Procurement</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section section-alt" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">04</span>
+          <h2>Selected work</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">Systems, models, and measured outcomes</span>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All work <span>07</span></button>
+          <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; geometry <span>04</span></button>
+          <button class="filter" data-filter="industrial" aria-pressed="false">Industrial <span>02</span></button>
+          <button class="filter" data-filter="software" aria-pressed="false">Software <span>01</span></button>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- P1 -->
+          <article class="project project-wide reveal" data-tags="ai">
+            <div class="project-visual">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Mesh to depth map and reconstruction pipeline">
+                <defs>
+                  <linearGradient id="p1grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#f5b544" /><stop offset="1" stop-color="#1f7a8c" />
+                  </linearGradient>
+                </defs>
+                <g class="pv-grid">
+                  <path d="M40 40H520M40 90H520M40 140H520M40 190H520M40 240H520" />
+                  <path d="M80 20V270M160 20V270M240 20V270M320 20V270M400 20V270M480 20V270" />
+                </g>
+                <!-- mesh -->
+                <g class="p1-mesh">
+                  <path d="M72 160 L128 130 L190 160 L134 192 Z" fill="rgba(83,215,193,.06)" stroke="#53d7c1" />
+                  <path d="M72 160 L72 200 L134 232 L134 192 Z" fill="rgba(83,215,193,.03)" stroke="#53d7c1" />
+                  <path d="M190 160 L190 200 L134 232 L134 192 Z" fill="none" stroke="#53d7c1" />
+                  <path d="M92 168 L112 179 L112 207 L92 196 Z" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.5)" />
+                  <circle cx="158" cy="184" r="7" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.6)" />
+                </g>
+                <path d="M64 154 L128 120 L198 154 L134 190 Z" fill="none" stroke="#f5b544" stroke-dasharray="4 4" opacity=".7" />
+                <text x="64" y="112" class="svg-label">MESH / OBB</text>
+
+                <path d="M214 170 H262" class="pv-arrow" />
+                <path d="M254 164 L262 170 L254 176" class="pv-arrow-head" />
+                <text x="214" y="160" class="svg-label">RAYCAST</text>
+
+                <!-- depth maps -->
+                <g>
+                  <rect x="282" y="78" width="100" height="100" fill="#0b1518" stroke="rgba(83,215,193,.45)" />
+                  <rect x="282" y="78" width="100" height="100" fill="url(#p1grad)" opacity=".18" />
+                  <path d="M300 148 Q322 112 344 138 T370 130" fill="none" stroke="#f5b544" stroke-width="1.6" />
+                  <text x="282" y="196" class="svg-label">TOP DEPTH</text>
+
+                  <rect x="400" y="78" width="100" height="100" fill="#0b1518" stroke="rgba(83,215,193,.45)" />
+                  <rect x="400" y="78" width="100" height="100" fill="url(#p1grad)" opacity=".12" />
+                  <path d="M418 150 Q442 122 462 146 T486 136" fill="none" stroke="#53d7c1" stroke-width="1.4" />
+                  <text x="400" y="196" class="svg-label">BOTTOM DEPTH</text>
+                </g>
+
+                <path d="M440 208 V236" class="pv-arrow" />
+                <path d="M434 228 L440 236 L446 228" class="pv-arrow-head" />
+                <text x="332" y="256" class="svg-label">2D → 3D RECONSTRUCTION</text>
+                <path d="M330 268 L470 268" stroke="rgba(83,215,193,.4)" stroke-dasharray="3 3" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—01</span>
+                <span class="p-domain">NCAI · Generative manufacturing</span>
+              </div>
+              <h3>3D geometry pipeline for generative design</h3>
+              <p>
+                A repeatable data pipeline that turns raw mechanical meshes into aligned,
+                noise-filtered depth maps and back into 3D surfaces — the dataset foundation for
+                training generative models for additive manufacturing.
+              </p>
+              <ul class="metric-row">
+                <li><b>90°</b><span>tolerance held</span></li>
+                <li><b>2×</b><span>depth views / part</span></li>
+                <li><b>512²</b><span>depth resolution</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>Python</li><li>trimesh</li><li>NumPy / SciPy</li><li>OBB</li><li>pythonocc</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>Generative manufacturing models need structured geometry data at scale. Raw STL/STEP meshes vary in orientation, scale, and mesh quality, so naive depth renders embed pose and noise into the training set.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Built a vectorized trimesh raycasting stack that shoots ray grids from above and below each part, keeps the nearest hit per ray, and reshapes the result into a 2D depth image. An OBB stage aligns asymmetric parts without distorting aspect ratio; SciPy and NumPy filters remove reconstruction noise while preserving right-angle features.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>Produced a scalable top/bottom depth-map dataset and a reverse 2D→3D path that writes OBJ meshes. Extended the same toolchain to SimJEB manufacturability checks and NURBGen PartABC evaluation data.</p>
+                  </div>
+                  <p class="case-note mono">STACK — Python · trimesh · NumPy · SciPy · pythonocc · CADQuery</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P2 -->
+          <article class="project reveal" data-tags="ai">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Rack with sixteen keypoints and a bounding box">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /><path d="M80 25V210M160 25V210M240 25V210M320 25V210" /></g>
+                <rect x="92" y="52" width="242" height="150" fill="none" stroke="#f5b544" stroke-dasharray="6 4" />
+                <g class="rack" stroke="#8fa3b0" fill="none">
+                  <path d="M110 72 L110 196 M130 64 L130 190 M300 64 L300 190 M320 72 L320 196" stroke-width="2" />
+                  <path d="M110 74 L130 66 M300 66 L320 74 M110 196 L130 190 M300 190 L320 196" stroke-width="1" />
+                  <path d="M118 96 L312 96 M118 128 L312 128 M118 160 L312 160" stroke-width="1" opacity=".65" />
+                  <path d="M118 96 L130 90 M312 96 L300 90 M118 160 L130 154 M312 160 L300 154" stroke-width=".8" opacity=".5" />
+                </g>
+                <g fill="#f5b544">
+                  <circle cx="110" cy="72" r="3.5" /><circle cx="130" cy="64" r="3.5" /><circle cx="110" cy="196" r="3.5" /><circle cx="130" cy="190" r="3.5" />
+                  <circle cx="300" cy="64" r="3.5" /><circle cx="320" cy="72" r="3.5" /><circle cx="300" cy="190" r="3.5" /><circle cx="320" cy="196" r="3.5" />
+                  <circle cx="118" cy="72" r="2.5" /><circle cx="312" cy="72" r="2.5" /><circle cx="118" cy="196" r="2.5" /><circle cx="312" cy="196" r="2.5" />
+                </g>
+                <g stroke="#53d7c1" stroke-dasharray="2 4" opacity=".55">
+                  <path d="M130 20 V58 M320 20 V58" />
+                </g>
+                <text x="30" y="26" class="svg-label">16 KEYPOINTS / FRAME</text>
+                <text x="296" y="222" class="svg-label">YOLOv8-POSE</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—02</span>
+                <span class="p-domain">NCAI · Industrial vision</span>
+              </div>
+              <h3>Rack pose estimation dataset</h3>
+              <p>
+                A 270-image keypoint dataset and pose model that lets a camera measure a wooden rack
+                automatically — width, height, and leg thickness — replacing manual corner clicking.
+              </p>
+              <ul class="metric-row">
+                <li><b>270</b><span>annotated frames</span></li>
+                <li><b>16</b><span>keypoints / frame</span></li>
+                <li><b>2</b><span>labeling rounds</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>CVAT</li><li>YOLOv8-pose</li><li>Colab T4</li><li>Keypoints</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>An industrial measurement system relied on a person clicking rack corners for every run. Automating it required a consistent 16-point schema across varied backgrounds, distances, and occlusions.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Defined a leg-ordering rule based on left-to-right image position rather than physical identity, so labels remain consistent from any camera angle. Annotated a stratified 70-image seed set, trained YOLOv8-pose, then used predictions to pre-label the remaining 200 images and corrected them in a second pass.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>Produced a complete 270-frame dataset and a deployable keypoint model for automated rack metrology, with occlusion handled as an explicit "not visible" state instead of missing points.</p>
+                  </div>
+                  <p class="case-note mono">STACK — CVAT · YOLOv8-pose · Python · Google Colab</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P3 -->
+          <article class="project reveal" data-tags="ai">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Audio waveform converted to MFCC features and classified on a microcontroller">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
+                <path d="M42 116 q10 -38 20 0 t20 0 q10 -54 20 0 t20 0 q10 -26 20 0 t20 0 q10 -48 20 0 t20 0 q10 -18 20 0" fill="none" stroke="#53d7c1" stroke-width="1.6" />
+                <text x="40" y="58" class="svg-label">MIC / 16 kHz</text>
+
+                <rect x="148" y="88" width="54" height="56" rx="2" fill="rgba(83,215,193,.06)" stroke="rgba(83,215,193,.45)" />
+                <g stroke="rgba(83,215,193,.5)"><path d="M158 130v-18M166 130v-30M174 130v-24M182 130v-34M190 130v-20" /></g>
+                <text x="148" y="162" class="svg-label">MFCC</text>
+
+                <path d="M214 116 H242" class="pv-arrow" /><path d="M236 111 L242 116 L236 121" class="pv-arrow-head" />
+
+                <rect x="254" y="78" width="92" height="76" rx="3" fill="#0b1518" stroke="rgba(245,181,68,.55)" />
+                <g stroke="rgba(245,181,68,.6)" stroke-width="1">
+                  <path d="M254 92h-8M254 106h-8M254 120h-8M254 134h-8M254 148h-8" />
+                  <path d="M346 92h8M346 106h8M346 120h8M346 134h8M346 148h8" />
+                </g>
+                <text x="266" y="112" class="svg-label amber">INT8</text>
+                <text x="266" y="130" class="svg-label">1D CNN</text>
+                <text x="266" y="146" class="svg-label">31.2 KB</text>
+
+                <path d="M354 116 H380" class="pv-arrow" />
+                <g transform="translate(384 104)" stroke="#53d7c1" fill="none">
+                  <path d="M0 12h10l5-8 6 16 6-12 5 4h8" />
+                </g>
+                <text x="30" y="208" class="svg-label">ARDUINO NANO 33 BLE SENSE</text>
+                <text x="292" y="208" class="svg-label amber">6 ms INFERENCE</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—03</span>
+                <span class="p-domain">NUST · Edge AI</span>
+              </div>
+              <h3>TinyML bioacoustic classifier</h3>
+              <p>
+                A real-time animal-sound classifier running entirely on a microcontroller:
+                MFCC feature extraction feeding an INT8-quantized 1D CNN inside a 31.2 KB footprint.
+              </p>
+              <ul class="metric-row">
+                <li><b>6 ms</b><span>inference</span></li>
+                <li><b>31.2 KB</b><span>model footprint</span></li>
+                <li><b>INT8</b><span>quantization</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>Arduino Nano 33 BLE</li><li>TFLite Micro</li><li>MFCC</li><li>1D CNN</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>Audio classification usually assumes a host with ample compute. The constraint here was the opposite: continuous inference on a battery-powered microcontroller with kilobytes — not megabytes — of memory.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Pipeline the microphone stream into MFCC features, train a compact 1D convolutional network, quantize weights to INT8, and deploy through TensorFlow Lite Micro on an Arduino Nano 33 BLE Sense.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>Real-time classification at roughly 6 ms per inference in a 31.2 KB model — small enough to coexist with the firmware on the device, with no cloud dependency.</p>
+                  </div>
+                  <p class="case-note mono">STACK — TensorFlow Lite Micro · Arduino · C++ · Python</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P4 -->
+          <article class="project reveal" data-tags="ai">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Network packets passing through CNN and BiLSTM layers to an intrusion alert">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
+                <g fill="none" stroke="rgba(83,215,193,.55)">
+                  <rect x="42" y="58" width="54" height="10" /><rect x="42" y="76" width="42" height="10" /><rect x="42" y="94" width="60" height="10" /><rect x="42" y="112" width="48" height="10" />
+                </g>
+                <text x="42" y="50" class="svg-label">NSL-KDD</text>
+
+                <path d="M110 96 H136" class="pv-arrow" /><path d="M130 91 L136 96 L130 101" class="pv-arrow-head" />
+
+                <g>
+                  <rect x="144" y="62" width="62" height="70" rx="3" fill="rgba(83,215,193,.05)" stroke="rgba(83,215,193,.45)" />
+                  <g stroke="rgba(83,215,193,.5)"><path d="M152 72h46M152 84h46M152 96h46M152 108h46M152 120h46" /></g>
+                  <text x="152" y="150" class="svg-label">CNN</text>
+                </g>
+
+                <path d="M214 96 H240" class="pv-arrow" /><path d="M234 91 L240 96 L234 101" class="pv-arrow-head" />
+
+                <g fill="none" stroke="rgba(245,181,68,.6)">
+                  <rect x="248" y="66" width="54" height="24" rx="3" /><rect x="248" y="100" width="54" height="24" rx="3" />
+                  <path d="M248 78h-6M302 78h6M248 112h-6M302 112h6" />
+                  <path d="M256 78h38M256 112h38" stroke-dasharray="2 3" />
+                </g>
+                <text x="248" y="150" class="svg-label amber">BiLSTM</text>
+
+                <path d="M310 96 H336" class="pv-arrow" /><path d="M330 91 L336 96 L330 101" class="pv-arrow-head" />
+
+                <g stroke="#53d7c1" fill="none">
+                  <path d="M360 74 L382 84 V108 L360 120 L338 108 V84 Z" />
+                  <path d="M350 96 l7 8 13-18" />
+                </g>
+                <text x="330" y="146" class="svg-label">ALERT</text>
+
+                <path d="M42 180 H160" stroke="rgba(245,181,68,.6)" stroke-width="1.4" />
+                <path d="M160 180 Q180 180 186 154 Q192 128 206 150" fill="none" stroke="rgba(245,181,68,.45)" stroke-dasharray="3 3" />
+                <text x="42" y="202" class="svg-label">ROC / PR / CONFUSION MATRIX</text>
+                <text x="330" y="202" class="svg-label amber">THESIS</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—04</span>
+                <span class="p-domain">NUST · MSc thesis · In progress</span>
+              </div>
+              <h3>CNN-BiLSTM intrusion detection</h3>
+              <p>
+                A hybrid intrusion-detection model for resource-constrained networks, evaluated on
+                NSL-KDD with an emphasis on class imbalance, detection latency, and edge feasibility.
+              </p>
+              <ul class="metric-row">
+                <li><b>CNN + BiLSTM</b><span>hybrid architecture</span></li>
+                <li><b>NSL-KDD</b><span>benchmark</span></li>
+                <li><b>In progress</b><span>thesis status</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>PyTorch</li><li>scikit-learn</li><li>NSL-KDD</li><li>ROC / PR</li><li>PCA</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Research question</h4>
+                    <p>Can a compact convolutional-recurrent model retain strong intrusion-detection performance while staying plausible for edge or gateway deployment, where full-scale deep IDS models are too expensive?</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Preprocess the NSL-KDD ARFF benchmark into normalized tabular tensors, then train a CNN-BiLSTM hybrid to learn local feature interactions and bidirectional sequence context. The evaluation suite covers accuracy, balanced accuracy, F1, ROC-AUC, average precision, confusion matrices, and PCA projections of learned representations.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Status</h4>
+                    <p>Model and evaluation harness under active development. Results will be reported only after the full benchmark protocol is complete; no accuracy is claimed yet.</p>
+                  </div>
+                  <p class="case-note mono">STACK — PyTorch · scikit-learn · pandas · Matplotlib · Seaborn</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P5 -->
+          <article class="project reveal" data-tags="software">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Flattened image pixels feeding a two-layer neural network with a binary output">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
+                <g stroke="rgba(83,215,193,.35)" fill="none">
+                  <rect x="40" y="70" width="64" height="64" />
+                  <path d="M56 70v64M72 70v64M88 70v64M40 86h64M40 102h64M40 118h64" />
+                </g>
+                <text x="40" y="60" class="svg-label">128 × 128 RGB</text>
+
+                <g stroke="rgba(83,215,193,.22)">
+                  <path d="M106 102 L168 84M106 102 L168 102M106 102 L168 120M106 102 L168 138" />
+                  <path d="M106 110 L168 84M106 110 L168 102M106 110 L168 120M106 110 L168 138" />
+                </g>
+                <g fill="#53d7c1">
+                  <circle cx="176" cy="82" r="3" /><circle cx="176" cy="100" r="3" /><circle cx="176" cy="118" r="3" /><circle cx="176" cy="136" r="3" />
+                  <circle cx="190" cy="86" r="3" /><circle cx="190" cy="104" r="3" /><circle cx="190" cy="122" r="3" /><circle cx="190" cy="140" r="3" />
+                  <circle cx="204" cy="82" r="3" /><circle cx="204" cy="100" r="3" /><circle cx="204" cy="118" r="3" /><circle cx="204" cy="136" r="3" />
+                  <circle cx="218" cy="86" r="3" /><circle cx="218" cy="104" r="3" /><circle cx="218" cy="122" r="3" /><circle cx="218" cy="140" r="3" />
+                </g>
+                <text x="168" y="60" class="svg-label">20 HIDDEN</text>
+
+                <g stroke="rgba(245,181,68,.3)">
+                  <path d="M226 82 L294 106M226 100 L294 106M226 118 L294 106M226 136 L294 106" />
+                </g>
+                <circle cx="302" cy="106" r="6" fill="rgba(245,181,68,.12)" stroke="#f5b544" />
+                <text x="294" y="88" class="svg-label amber">SIGMOID</text>
+                <text x="336" y="110" class="svg-label">1 / 0</text>
+
+                <text x="40" y="168" class="svg-label">49,152 → 20 → 1</text>
+                <path d="M40 180 H380" stroke="rgba(148,163,184,.25)" stroke-dasharray="3 4" />
+                <text x="40" y="202" class="svg-label amber">NUMPY · NO FRAMEWORK</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—05</span>
+                <span class="p-domain">ML coursework · From scratch</span>
+              </div>
+              <h3>Facial recognition neural network in NumPy</h3>
+              <p>
+                A two-layer classifier implemented without a deep-learning framework: manual forward
+                and backward propagation, gradient descent, and a batch predictor over image folders.
+              </p>
+              <ul class="metric-row">
+                <li><b>49,152</b><span>input features</span></li>
+                <li><b>20</b><span>hidden units</span></li>
+                <li><b>100%</b><span>validation, given split</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>NumPy</li><li>PIL</li><li>Matplotlib</li><li>Backpropagation</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>Build a working face classifier while exposing every matrix operation: no PyTorch, no autograd, no pretrained weights.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Flattened 128×128 RGB images into 49,152-dimensional vectors, implemented ReLU and sigmoid activations, hand-derived the gradients for a 20-unit hidden layer, and trained with batch gradient descent. Added a CLI that scans a directory, predicts each image, and reports the probability distribution.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>Converged to 100% training and validation accuracy on the provided split by iteration 100. The report explicitly frames this as a small, controlled dataset — a demonstration of the mechanics, not evidence of real-world generalization.</p>
+                  </div>
+                  <p class="case-note mono">STACK — NumPy · PIL · Matplotlib · custom backprop</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P6 -->
+          <article class="project reveal" data-tags="industrial">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Five-effect evaporator train with vapor cascade and improved steam economy">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
+                <g fill="rgba(83,215,193,.04)" stroke="rgba(83,215,193,.5)">
+                  <rect x="46" y="78" width="44" height="58" rx="2" />
+                  <rect x="112" y="78" width="44" height="58" rx="2" />
+                  <rect x="178" y="78" width="44" height="58" rx="2" />
+                  <rect x="244" y="78" width="44" height="58" rx="2" />
+                  <rect x="310" y="78" width="44" height="58" rx="2" />
+                </g>
+                <g class="mono-small" fill="#8fa3b0" text-anchor="middle">
+                  <text x="68" y="112">V1</text><text x="134" y="112">V2</text><text x="200" y="112">V3</text><text x="266" y="112">V4</text><text x="332" y="112">V5</text>
+                </g>
+                <g stroke="#f5b544" stroke-width="1.2" fill="none">
+                  <path d="M68 70 Q68 56 84 56 H118 Q134 56 134 70" />
+                  <path d="M134 70 Q134 50 150 50 H184 Q200 50 200 70" />
+                  <path d="M200 70 Q200 44 216 44 H250 Q266 44 266 70" />
+                  <path d="M266 70 Q266 38 282 38 H316 Q332 38 332 70" />
+                </g>
+                <g fill="#f5b544"><circle cx="68" cy="56" r="2" /><circle cx="134" cy="50" r="2" /><circle cx="200" cy="44" r="2" /><circle cx="266" cy="38" r="2" /></g>
+                <text x="46" y="164" class="svg-label">V1 → V5 VAPOR CASCADE</text>
+
+                <path d="M46 190 H354" stroke="rgba(148,163,184,.25)" />
+                <text x="46" y="210" class="svg-label">STEAM ECONOMY</text>
+                <text x="250" y="210" class="svg-label amber">1.88 → 2.20</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—06</span>
+                <span class="p-domain">Premier Group · Process engineering</span>
+              </div>
+              <h3>Sugar mill thermal optimization</h3>
+              <p>
+                A thermodynamic retrofit study for an 8,200 TCD mill: falling-film evaporators, a
+                five-stage vapor cascade, and a measured path from 44% to 38% steam on cane.
+              </p>
+              <ul class="metric-row">
+                <li><b>44→38%</b><span>steam on cane</span></li>
+                <li><b>1.88→2.20</b><span>steam economy</span></li>
+                <li><b>6,000 m²</b><span>FFE retrofit</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>Mass / energy balance</li><li>Falling-film evaporators</li><li>DCH</li><li>CAPEX / ROI</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>The mill's legacy Robert-type evaporators consumed 44% steam on cane and left low-grade vapor unused. The target was 38%, without compromising juice quality or heat-transfer reliability.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Built a plant-wide thermodynamic model covering juice mass balance, vapor bleed, and heat transfer. Modelled replacement with 6,000 m² falling-film evaporators, then designed a V1–V5 cascading vapor hierarchy with direct-contact heaters to reuse low-grade vapor. Added scaling-management protocols based on empirical U-value decay.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>A validated route from 1.88 to 2.20 kg water / kg steam and 44% → 38% steam on cane, with a techno-economic case for CAPEX, seasonal bagasse savings, and payback.</p>
+                  </div>
+                  <p class="case-note mono">STACK — Thermodynamic modelling · mass/energy balances · techno-economic analysis</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- P7 -->
+          <article class="project reveal" data-tags="industrial">
+            <div class="project-visual">
+              <svg viewBox="0 0 420 230" role="img" aria-label="Conveyor belt with pulleys and finite element stress analysis">
+                <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
+                <g fill="none">
+                  <path d="M108 96 H300 A28 28 0 0 1 300 152 H108 A28 28 0 0 1 108 96 Z" stroke="rgba(83,215,193,.5)" stroke-width="2" />
+                  <circle cx="108" cy="124" r="26" stroke="rgba(83,215,193,.65)" />
+                  <circle cx="300" cy="124" r="26" stroke="rgba(83,215,193,.65)" />
+                  <circle cx="108" cy="124" r="4" fill="rgba(83,215,193,.5)" />
+                  <circle cx="300" cy="124" r="4" fill="rgba(83,215,193,.5)" />
+                  <path d="M108 96 l26 0 M108 152 l26 0 M300 96 l-26 0 M300 152 l-26 0" stroke="rgba(83,215,193,.3)" stroke-dasharray="2 3" />
+                </g>
+                <g fill="rgba(245,181,68,.25)" stroke="rgba(245,181,68,.7)">
+                  <rect x="160" y="112" width="34" height="24" />
+                  <rect x="214" y="112" width="34" height="24" />
+                </g>
+                <text x="56" y="72" class="svg-label">FEA / FATIGUE</text>
+                <text x="286" y="72" class="svg-label amber">$1k / hr</text>
+                <text x="56" y="200" class="svg-label">DAYS → HOURS DOWNTIME</text>
+                <path d="M108 168 H340" stroke="rgba(148,163,184,.25)" stroke-dasharray="3 4" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="p-index">P—07</span>
+                <span class="p-domain">PMG · Capstone · Penn State</span>
+              </div>
+              <h3>Conveyor reliability redesign</h3>
+              <p>
+                A finite-element-led redesign of conveyor components and a motor key/shaft coupling
+                that turned multi-day failure recovery into hours.
+              </p>
+              <ul class="metric-row">
+                <li><b>Days → hours</b><span>downtime</span></li>
+                <li><b>$1,000/hr</b><span>avoided loss</span></li>
+                <li><b>FEA</b><span>fatigue life</span></li>
+              </ul>
+              <ul class="tag-list">
+                <li>SolidWorks</li><li>FEA</li><li>BOM criticality</li><li>Risk analysis</li>
+              </ul>
+              <details class="case">
+                <summary><span>Open case study</span><span class="case-plus" aria-hidden="true">+</span></summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>Problem</h4>
+                    <p>The client's automatic conveyor system suffered failures that took days to recover. Critical spares were not identified in advance, and the motor key/shaft connection was a recurring weak point.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Approach</h4>
+                    <p>Ran SolidWorks FEA on conveyor components to improve fatigue life, redesigned the key/shaft connection, and built a bill of materials ranked by criticality. Added a risk analysis so the plant could pre-stock the parts most likely to stop the line.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Result</h4>
+                    <p>Failure recovery dropped from days to hours, avoiding an estimated $1,000 per hour in lost production. The client received a prioritized spare-parts strategy instead of a single redesigned part.</p>
+                  </div>
+                  <p class="case-note mono">STACK — SolidWorks · FEA · BOM · risk analysis</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No projects match this filter.</p>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section class="section" id="research">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">05</span>
+          <h2>Research &amp; code</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">Questions under investigation</span>
+        </div>
+
+        <div class="research-layout">
+          <div class="research-main">
+            <article class="research-item reveal">
+              <div class="research-top">
+                <span class="mono">THESIS / 2025 — PRESENT</span>
+                <span class="badge badge-live">In progress</span>
+              </div>
+              <h3>Lightweight intrusion detection for edge networks</h3>
+              <p>
+                MSc research at NUST on hybrid CNN-BiLSTM detection for resource-constrained
+                environments. The work asks whether convolutional feature extraction plus
+                bidirectional temporal context can match heavier IDS architectures at a fraction of
+                the deployment cost.
+              </p>
+              <ul class="research-points">
+                <li>NSL-KDD benchmark, normalized tabular tensors, class-aware evaluation.</li>
+                <li>Metrics suite: accuracy, balanced accuracy, F1, ROC-AUC, average precision, confusion matrices, PCA of learned features.</li>
+                <li>Benchmarked against the Efficient Deep CNN-BiLSTM IDS literature and TinyML edge-security work.</li>
+              </ul>
+              <div class="research-foot">
+                <ul class="tag-list"><li>PyTorch</li><li>CNN-BiLSTM</li><li>NSL-KDD</li><li>Edge AI</li></ul>
+                <span class="mono muted">Results pending full protocol</span>
+              </div>
+            </article>
+
+            <article class="research-item reveal">
+              <div class="research-top">
+                <span class="mono">NCAI / 2026</span>
+                <span class="badge">Implementation</span>
+              </div>
+              <h3>PartABC preparation for NURBGen</h3>
+              <p>
+                Text-to-CAD systems need kernel-valid surface data, not triangle soup. I implemented
+                a STEP → NURBS conversion path for the PartABC dataset to support evaluation of
+                NURBGen, an AAAI 2026 framework that generates editable NURBS surfaces from text and
+                exports STEP files.
+              </p>
+              <ul class="research-points">
+                <li>Extracted ABC STEP models, converted B-rep faces to B-spline surfaces with pythonocc, and serialized hybrid JSON descriptions.</li>
+                <li>Configured the NURBGen environment (CUDA, FlashAttention, OCCUtils) and ran sample inference and STEP export.</li>
+              </ul>
+              <div class="research-foot">
+                <ul class="tag-list"><li>pythonocc</li><li>NURBS</li><li>STEP</li><li>OCCUtils</li></ul>
+                <a class="text-link" href="https://arxiv.org/abs/2511.06194" target="_blank" rel="noopener">NURBGen paper ↗</a>
+              </div>
+            </article>
+
+            <article class="research-item reveal">
+              <div class="research-top">
+                <span class="mono">NCAI / 2026</span>
+                <span class="badge">Exploration</span>
+              </div>
+              <h3>Mesh-to-CAD program synthesis</h3>
+              <p>
+                Studied and ran the CADFit pipeline for reconstructing editable CAD programs from
+                meshes: planar contour extraction, primitive fitting, sketch analysis, greedy program
+                search, and an MLP loop classifier, scored with an IoU evaluator.
+              </p>
+              <ul class="research-points">
+                <li>Traced how mesh geometry becomes a sequence of CAD operations — a direct bridge between my mechanical design background and program synthesis.</li>
+                <li>Connected the pipeline to the manufacturability question at the center of my NCAI work.</li>
+              </ul>
+              <div class="research-foot">
+                <ul class="tag-list"><li>CADQuery</li><li>trimesh</li><li>MLP</li><li>Greedy search</li></ul>
+                <span class="mono muted">CADFit / 2026</span>
+              </div>
+            </article>
+          </div>
+
+          <aside class="research-side reveal">
+            <div class="side-card">
+              <p class="mono">TINYML SURVEY</p>
+              <h3>Edge vision security: 10-study synthesis</h3>
+              <p>
+                A structured comparison of TinyML surveillance and intrusion-detection papers across
+                model family, dataset, edge device, compression, accuracy, latency, and memory
+                footprint.
+              </p>
+              <ul class="side-list">
+                <li><span>Devices</span> Jetson Nano / Xavier NX, Raspberry Pi 3–5, ESP32, STM32L4</li>
+                <li><span>Compression</span> INT8 quantization, pruning, PCA, QAT</li>
+                <li><span>Best latency</span> 1.22 ms on Jetson Xavier NX</li>
+                <li><span>Smallest model</span> 40.1 kB FOMO on ESP32</li>
+              </ul>
+              <p class="mono muted">EC817 · NUST</p>
+            </div>
+
+            <div class="side-card side-accent">
+              <p class="mono">RESEARCH FOCUS</p>
+              <h3>Generative design should be buildable.</h3>
+              <p>
+                The open problem is not producing geometry — it is producing geometry that is
+                CAD-native, constraint-consistent, and manufacturable. That question connects my
+                depth-map pipelines, mesh-to-CAD work, and industrial design experience.
+              </p>
+              <div class="tag-list"><span>DfAM</span><span>B-rep</span><span>Diffusion</span><span>Constraints</span></div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="github-block reveal">
+          <div class="github-head">
+            <div>
+              <p class="mono">OPEN SOURCE</p>
+              <h3>github.com/kash117117</h3>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/kash117117/" target="_blank" rel="noopener">View profile ↗</a>
+          </div>
+          <div class="repo-grid">
+            <a class="repo-card" href="https://github.com/kash117117/Student_Management_System" target="_blank" rel="noopener">
+              <div class="repo-top"><span class="repo-icon" aria-hidden="true">{ }</span><span class="mono">Python</span></div>
+              <h4>Student_Management_System</h4>
+              <p>Object-oriented student, subject, enrollment, grading, attendance, and reporting system with file-backed persistence and input validation.</p>
+              <span class="repo-link">Inspect repository ↗</span>
+            </a>
+            <a class="repo-card" href="https://github.com/kash117117/hang_man" target="_blank" rel="noopener">
+              <div class="repo-top"><span class="repo-icon" aria-hidden="true">_</span><span class="mono">Python</span></div>
+              <h4>hang_man</h4>
+              <p>Terminal Hangman with four word categories, scoring, ASCII states, and structured per-session logging for replay and review.</p>
+              <span class="repo-link">Inspect repository ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION / RECOGNITION ================= -->
+    <section class="section section-alt" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">06</span>
+          <h2>Education &amp; recognition</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-kicker">Foundation and evidence</span>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="mono">2025 — PRESENT</span>
+            <h3>MSc Robotics &amp; Artificial Intelligence</h3>
+            <p class="edu-org">National University of Sciences and Technology (NUST) · Pakistan</p>
+            <p>Graduate work spanning deep learning, computer vision, edge AI, and generative methods for engineering design. Thesis on lightweight CNN-BiLSTM intrusion detection.</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="mono">2015 — 2019</span>
+            <h3>BSc Mechanical Engineering</h3>
+            <p class="edu-org">The Pennsylvania State University · United States</p>
+            <p>Mechanical systems, manufacturing, thermodynamics, and design. Dean's List in Fall 2016, Spring 2017, Spring 2018, and Spring 2019.</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="mono">PROFESSIONAL</span>
+            <h3>Certification</h3>
+            <p class="edu-org">Geometric Dimensioning &amp; Tolerancing</p>
+            <p>ASME member. Additional training in high-performance computing, Linux, and Slurm cluster workflows.</p>
+          </article>
+        </div>
+
+        <div class="awards reveal">
+          <h3 class="awards-title mono">SELECTED RECOGNITION</h3>
+          <ul>
+            <li><span>2022</span><p><strong>Department Excellence Award</strong> — PepsiCo AMESA CEO, for utility-system engineering.</p></li>
+            <li><span>2019</span><p><strong>Dean's List</strong> — Penn State, four semesters; graduation stole as Director of Logistics, ASME Chapter.</p></li>
+            <li><span>2019</span><p><strong>Lockheed Martin prototype</strong> — produced a USB-hub casing through additive manufacturing.</p></li>
+            <li><span>2019</span><p><strong>Wind turbine design</strong> — SolidWorks model ranked 10th by generated power in a team competition.</p></li>
+            <li><span>2016</span><p><strong>IGCSE Gold Medal</strong> — 8 A grades and 1 A*, plus a hydrodynamics project producing shoes that walk on water.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="contact-inner reveal">
+          <div>
+            <p class="mono section-kicker">07 / CONTACT</p>
+            <h2>Have a hard engineering problem?</h2>
+            <p class="contact-lede">I'm interested in work where physical constraints, data, and intelligent systems meet — from manufacturing R&amp;D to applied machine learning.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="mailto:kashan.nazim6@gmail.com">kashan.nazim6@gmail.com <span aria-hidden="true">↗</span></a>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/kashannazim/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://github.com/kash117117/" target="_blank" rel="noopener">GitHub</a>
+              <a href="tel:+923465114288">+92 346 5114288</a>
+              <span>Islamabad, Pakistan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">KN</span>
+        <p>Muhammad Kashan Nazim · Mechanical Engineer / Robotics &amp; AI</p>
+      </div>
+      <p class="mono">Compiled from CV, research code, and engineering project files · <span id="year">2026</span></p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
