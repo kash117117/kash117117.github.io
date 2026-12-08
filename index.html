@@ -10,13 +10,13 @@
   <meta property="og:description" content="From thermodynamic balances to learned 3D geometry. Selected engineering work across AI, CAD, edge computing, and industrial systems." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kash117117.github.io/" />
-  <meta name="theme-color" content="#0a0f12" />
+  <meta name="theme-color" content="#f2efe7" />
   <link rel="canonical" href="https://kash117117.github.io/" />
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -37,6 +37,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><i id="scroll-progress-bar"></i></div>
   <noscript>
     <style>
       .js .reveal { opacity: 1 !important; transform: none !important; }
@@ -63,7 +64,9 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-ghost btn-sm" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+        <a class="header-cv" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">CV
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" /></svg>
+        </a>
         <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">
           <span></span><span></span>
         </button>
@@ -76,13 +79,13 @@
     <section class="hero" id="top">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow reveal">
-            <span class="pulse" aria-hidden="true"></span>
-            Islamabad, Pakistan <span class="sep">/</span> MSc Robotics &amp; AI · NUST
+          <p class="hero-kicker reveal">
+            <span class="tick" aria-hidden="true"></span>
+            Islamabad, Pakistan <span class="sep">/</span> MSc Robotics &amp; AI, NUST
           </p>
 
           <h1 class="reveal">
-            From thermodynamic balances to <span class="hl">learned 3D&nbsp;geometry.</span>
+            From thermodynamic balances to learned 3D&nbsp;geometry<span class="end-dot">.</span>
           </h1>
 
           <p class="lede reveal">
@@ -92,101 +95,47 @@
           </p>
 
           <div class="hero-actions reveal">
-            <a class="btn btn-primary" href="#work">View engineering work <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-ghost" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-primary" href="#work">
+              View engineering work
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v9M4.5 8.5 8 12l3.5-3.5" /></svg>
+            </a>
+            <a class="btn btn-quiet" href="assets/Kashan-Nazim-CV.pdf" target="_blank" rel="noopener">
+              Download CV
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" /></svg>
+            </a>
           </div>
 
           <ul class="hero-facts reveal" aria-label="Quick facts">
             <li><span>BSc</span> Mechanical Engineering, Penn State</li>
             <li><span>MSc</span> Robotics &amp; AI, NUST</li>
-            <li><span>Focus</span> Generative manufacturing · Edge AI</li>
+            <li><span>Focus</span> Generative manufacturing and edge AI</li>
           </ul>
         </div>
 
-        <aside class="schematic reveal" aria-label="Engineering pipeline schematic">
-          <div class="schematic-head">
-            <span class="mono">FIG. 01 — GEOMETRY PIPELINE</span>
-            <span class="status"><i></i> ACTIVE</span>
+                <aside class="viewer reveal" aria-label="Interactive 3D bracket with depth scan">
+          <div class="viewer-head">
+            <span class="mono">Fig. 01 · Bracket depth scan</span>
+            <button class="scan-toggle" id="scan-toggle" type="button" aria-pressed="true">
+              <span class="scan-dot" aria-hidden="true"></span>
+              <span class="scan-label">Scan on</span>
+            </button>
           </div>
 
-          <svg class="schematic-svg" viewBox="0 0 520 370" role="img" aria-labelledby="fig1-title fig1-desc">
-            <title id="fig1-title">3D mesh to depth map pipeline</title>
-            <desc id="fig1-desc">A mechanical bracket is aligned with an oriented bounding box, raycast from above, and converted into a high-resolution depth map.</desc>
-            <defs>
-              <linearGradient id="depthGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#f5b544" />
-                <stop offset="0.45" stop-color="#53d7c1" />
-                <stop offset="1" stop-color="#1f7a8c" />
-              </linearGradient>
-              <pattern id="heroGrid" width="26" height="26" patternUnits="userSpaceOnUse">
-                <path d="M26 0H0V26" fill="none" stroke="rgba(148,163,184,.12)" stroke-width="1" />
-              </pattern>
-              <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur stdDeviation="4" result="blur" />
-                <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-              </filter>
-            </defs>
-
-            <rect width="520" height="370" fill="url(#heroGrid)" opacity=".55" />
-
-            <!-- part -->
-            <g class="fig-part">
-              <path d="M88 214 L158 178 L232 214 L162 250 Z" fill="rgba(83,215,193,.07)" stroke="#53d7c1" stroke-width="1.4" />
-              <path d="M88 214 L88 252 L162 288 L162 250 Z" fill="rgba(83,215,193,.04)" stroke="#53d7c1" stroke-width="1.2" />
-              <path d="M232 214 L232 252 L162 288 L162 250 Z" fill="rgba(83,215,193,.02)" stroke="#53d7c1" stroke-width="1.2" />
-              <path d="M112 222 L138 235 L138 266 L112 253 Z" fill="rgba(10,15,18,.7)" stroke="rgba(83,215,193,.55)" stroke-width="1" />
-              <circle cx="188" cy="239" r="9" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.65)" stroke-width="1" />
-            </g>
-
-            <!-- OBB -->
-            <path d="M82 210 L158 170 L238 210 L162 250 Z" fill="none" stroke="#f5b544" stroke-width="1" stroke-dasharray="5 5" opacity=".8" />
-            <path d="M82 210 L82 248 M238 210 L238 248 M162 250 L162 288" stroke="#f5b544" stroke-width="1" stroke-dasharray="3 4" opacity=".55" />
-
-            <!-- rays -->
-            <g stroke="#53d7c1" stroke-width=".8" opacity=".5">
-              <path d="M112 64 L112 176" /><path d="M137 64 L137 172" /><path d="M162 64 L162 168" />
-              <path d="M187 64 L187 166" /><path d="M212 64 L212 168" /><path d="M232 64 L232 174" />
-            </g>
-            <g fill="#53d7c1" opacity=".9">
-              <circle cx="112" cy="176" r="2" /><circle cx="137" cy="172" r="2" /><circle cx="162" cy="168" r="2" />
-              <circle cx="187" cy="166" r="2" /><circle cx="212" cy="168" r="2" /><circle cx="232" cy="174" r="2" />
-            </g>
-            <text x="86" y="54" class="svg-label">RAYCAST</text>
-            <path d="M88 58 L76 58 L76 168" stroke="rgba(83,215,193,.4)" stroke-width=".8" fill="none" />
-
-            <!-- arrow -->
-            <path d="M264 182 L312 182" stroke="rgba(230,237,243,.35)" stroke-width="1.2" />
-            <path d="M304 176 L312 182 L304 188" fill="none" stroke="rgba(230,237,243,.55)" stroke-width="1.2" />
-            <text x="266" y="172" class="svg-label">PROJECT</text>
-
-            <!-- depth map -->
-            <g class="fig-depth">
-              <rect x="328" y="124" width="150" height="150" fill="#0b1518" stroke="rgba(83,215,193,.5)" stroke-width="1" />
-              <rect x="328" y="124" width="150" height="150" fill="url(#depthGrad)" opacity=".22" />
-              <g stroke="rgba(83,215,193,.18)" stroke-width=".7">
-                <path d="M328 149 H478 M328 174 H478 M328 199 H478 M328 224 H478 M328 249 H478" />
-                <path d="M353 124 V274 M378 124 V274 M403 124 V274 M428 124 V274 M453 124 V274" />
-              </g>
-              <path d="M352 196 Q378 160 404 188 T456 178" fill="none" stroke="#f5b544" stroke-width="1.6" filter="url(#glow)" />
-              <path d="M352 224 Q392 200 420 226 T458 214" fill="none" stroke="#53d7c1" stroke-width="1.4" />
-              <text x="328" y="298" class="svg-label">H = 512 × 512</text>
-              <text x="416" y="298" class="svg-label">TOP VIEW</text>
-            </g>
-
-            <g class="svg-notes">
-              <text x="30" y="330">INPUT / STL · STEP</text>
-              <text x="216" y="330">ALIGN / OBB</text>
-              <text x="400" y="330">OUTPUT / DEPTH</text>
-              <path d="M30 338 H120 M216 338 H292 M400 338 H478" stroke="rgba(148,163,184,.25)" stroke-width=".8" />
-            </g>
-
-            <line x1="0" y1="96" x2="520" y2="96" stroke="rgba(148,163,184,.16)" stroke-width="1" stroke-dasharray="2 6" />
-          </svg>
-
-          <div class="schematic-foot">
-            <span class="mono">trimesh · NumPy · SciPy</span>
-            <span class="mono">NCAI / DEEP LEARNING LAB</span>
+          <div class="viewer-stage" id="viewer-stage">
+            <canvas id="part-canvas" role="img" aria-label="Wireframe of a machined mounting bracket rotating in 3D, with vertical raycast lines and a live depth map"></canvas>
+            <span class="viewer-corner tl" aria-hidden="true"></span>
+            <span class="viewer-corner tr" aria-hidden="true"></span>
+            <span class="viewer-corner bl" aria-hidden="true"></span>
+            <span class="viewer-corner br" aria-hidden="true"></span>
+            <p class="viewer-hint" id="viewer-hint">Drag to rotate</p>
           </div>
+
+          <dl class="viewer-readout">
+            <div><dt>Yaw</dt><dd id="read-yaw">024°</dd></div>
+            <div><dt>Pitch</dt><dd id="read-pitch">−18°</dd></div>
+            <div><dt>Rays</dt><dd>512²</dd></div>
+            <div><dt>Source</dt><dd>STL</dd></div>
+          </dl>
         </aside>
       </div>
 
@@ -194,32 +143,32 @@
         <dl class="stats-strip reveal">
           <div>
             <dt>Steam on cane</dt>
-            <dd><span>44</span>→<span>38</span>%</dd>
+            <dd><span class="stat" data-to="44">44</span>→<span class="stat" data-to="38">38</span>%</dd>
             <p>8,200 TCD sugar mill</p>
           </div>
           <div>
             <dt>Steam economy</dt>
-            <dd><span>1.88</span>→<span>2.20</span></dd>
+            <dd><span class="stat" data-to="1.88" data-decimals="2">1.88</span>→<span class="stat" data-to="2.20" data-decimals="2">2.20</span></dd>
             <p>kg water / kg steam</p>
           </div>
           <div>
             <dt>Fiber deployment</dt>
-            <dd><span>500</span>k</dd>
+            <dd><span class="stat" data-to="500">500</span>k</dd>
             <p>FTTH lines coordinated</p>
           </div>
           <div>
             <dt>Edge inference</dt>
-            <dd><span>6</span> ms</dd>
+            <dd><span class="stat" data-to="6">6</span> ms</dd>
             <p>31.2 KB TinyML model</p>
           </div>
           <div>
             <dt>Keypoint dataset</dt>
-            <dd><span>270</span></dd>
+            <dd><span class="stat" data-to="270">270</span></dd>
             <p>annotated rack frames</p>
           </div>
           <div>
             <dt>Downtime avoided</dt>
-            <dd><span>$1k</span>/hr</dd>
+            <dd>$<span class="stat" data-to="1">1</span>k/hr</dd>
             <p>conveyor redesign</p>
           </div>
         </dl>
@@ -270,7 +219,7 @@
           </div>
 
           <div class="principles reveal">
-            <p class="mono principles-title">OPERATING PRINCIPLES</p>
+            <p class="mono principles-title">Operating principles</p>
             <ol>
               <li>
                 <span class="num">01</span>
@@ -356,9 +305,9 @@
         </div>
 
         <div class="toolchain reveal">
-          <span class="mono">LANGUAGES</span>
+          <span class="mono">Languages</span>
           <p>English <span>fluent</span> · German <span>working knowledge</span> · Urdu <span>native</span></p>
-          <span class="mono">CERTIFICATION</span>
+          <span class="mono">Certification</span>
           <p>Geometric Dimensioning &amp; Tolerancing</p>
         </div>
       </div>
@@ -556,7 +505,7 @@
               <svg viewBox="0 0 560 300" role="img" aria-label="Mesh to depth map and reconstruction pipeline">
                 <defs>
                   <linearGradient id="p1grad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#f5b544" /><stop offset="1" stop-color="#1f7a8c" />
+                    <stop offset="0" stop-color="#c05621" /><stop offset="1" stop-color="#2f6f8f" />
                   </linearGradient>
                 </defs>
                 <g class="pv-grid">
@@ -565,13 +514,13 @@
                 </g>
                 <!-- mesh -->
                 <g class="p1-mesh">
-                  <path d="M72 160 L128 130 L190 160 L134 192 Z" fill="rgba(83,215,193,.06)" stroke="#53d7c1" />
-                  <path d="M72 160 L72 200 L134 232 L134 192 Z" fill="rgba(83,215,193,.03)" stroke="#53d7c1" />
-                  <path d="M190 160 L190 200 L134 232 L134 192 Z" fill="none" stroke="#53d7c1" />
-                  <path d="M92 168 L112 179 L112 207 L92 196 Z" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.5)" />
-                  <circle cx="158" cy="184" r="7" fill="rgba(10,15,18,.8)" stroke="rgba(83,215,193,.6)" />
+                  <path d="M72 160 L128 130 L190 160 L134 192 Z" fill="rgba(60,60,55,.06)" stroke="#565650" />
+                  <path d="M72 160 L72 200 L134 232 L134 192 Z" fill="rgba(60,60,55,.03)" stroke="#565650" />
+                  <path d="M190 160 L190 200 L134 232 L134 192 Z" fill="none" stroke="#565650" />
+                  <path d="M92 168 L112 179 L112 207 L92 196 Z" fill="rgba(247,244,236,.8)" stroke="rgba(60,60,55,.5)" />
+                  <circle cx="158" cy="184" r="7" fill="rgba(247,244,236,.8)" stroke="rgba(60,60,55,.6)" />
                 </g>
-                <path d="M64 154 L128 120 L198 154 L134 190 Z" fill="none" stroke="#f5b544" stroke-dasharray="4 4" opacity=".7" />
+                <path d="M64 154 L128 120 L198 154 L134 190 Z" fill="none" stroke="#c05621" stroke-dasharray="4 4" opacity=".7" />
                 <text x="64" y="112" class="svg-label">MESH / OBB</text>
 
                 <path d="M214 170 H262" class="pv-arrow" />
@@ -580,21 +529,21 @@
 
                 <!-- depth maps -->
                 <g>
-                  <rect x="282" y="78" width="100" height="100" fill="#0b1518" stroke="rgba(83,215,193,.45)" />
+                  <rect x="282" y="78" width="100" height="100" fill="#f7f4ec" stroke="rgba(60,60,55,.45)" />
                   <rect x="282" y="78" width="100" height="100" fill="url(#p1grad)" opacity=".18" />
-                  <path d="M300 148 Q322 112 344 138 T370 130" fill="none" stroke="#f5b544" stroke-width="1.6" />
+                  <path d="M300 148 Q322 112 344 138 T370 130" fill="none" stroke="#c05621" stroke-width="1.6" />
                   <text x="282" y="196" class="svg-label">TOP DEPTH</text>
 
-                  <rect x="400" y="78" width="100" height="100" fill="#0b1518" stroke="rgba(83,215,193,.45)" />
+                  <rect x="400" y="78" width="100" height="100" fill="#f7f4ec" stroke="rgba(60,60,55,.45)" />
                   <rect x="400" y="78" width="100" height="100" fill="url(#p1grad)" opacity=".12" />
-                  <path d="M418 150 Q442 122 462 146 T486 136" fill="none" stroke="#53d7c1" stroke-width="1.4" />
+                  <path d="M418 150 Q442 122 462 146 T486 136" fill="none" stroke="#565650" stroke-width="1.4" />
                   <text x="400" y="196" class="svg-label">BOTTOM DEPTH</text>
                 </g>
 
                 <path d="M440 208 V236" class="pv-arrow" />
                 <path d="M434 228 L440 236 L446 228" class="pv-arrow-head" />
                 <text x="332" y="256" class="svg-label">2D → 3D RECONSTRUCTION</text>
-                <path d="M330 268 L470 268" stroke="rgba(83,215,193,.4)" stroke-dasharray="3 3" />
+                <path d="M330 268 L470 268" stroke="rgba(60,60,55,.4)" stroke-dasharray="3 3" />
               </svg>
             </div>
             <div class="project-body">
@@ -631,7 +580,7 @@
                     <h4>Result</h4>
                     <p>Produced a scalable top/bottom depth-map dataset and a reverse 2D→3D path that writes OBJ meshes. Extended the same toolchain to SimJEB manufacturability checks and NURBGen PartABC evaluation data.</p>
                   </div>
-                  <p class="case-note mono">STACK — Python · trimesh · NumPy · SciPy · pythonocc · CADQuery</p>
+                  <p class="case-note mono">Stack — Python · trimesh · NumPy · SciPy · pythonocc · CADQuery</p>
                 </div>
               </details>
             </div>
@@ -642,19 +591,19 @@
             <div class="project-visual">
               <svg viewBox="0 0 420 230" role="img" aria-label="Rack with sixteen keypoints and a bounding box">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /><path d="M80 25V210M160 25V210M240 25V210M320 25V210" /></g>
-                <rect x="92" y="52" width="242" height="150" fill="none" stroke="#f5b544" stroke-dasharray="6 4" />
-                <g class="rack" stroke="#8fa3b0" fill="none">
+                <rect x="92" y="52" width="242" height="150" fill="none" stroke="#c05621" stroke-dasharray="6 4" />
+                <g class="rack" stroke="#8a887d" fill="none">
                   <path d="M110 72 L110 196 M130 64 L130 190 M300 64 L300 190 M320 72 L320 196" stroke-width="2" />
                   <path d="M110 74 L130 66 M300 66 L320 74 M110 196 L130 190 M300 190 L320 196" stroke-width="1" />
                   <path d="M118 96 L312 96 M118 128 L312 128 M118 160 L312 160" stroke-width="1" opacity=".65" />
                   <path d="M118 96 L130 90 M312 96 L300 90 M118 160 L130 154 M312 160 L300 154" stroke-width=".8" opacity=".5" />
                 </g>
-                <g fill="#f5b544">
+                <g fill="#c05621">
                   <circle cx="110" cy="72" r="3.5" /><circle cx="130" cy="64" r="3.5" /><circle cx="110" cy="196" r="3.5" /><circle cx="130" cy="190" r="3.5" />
                   <circle cx="300" cy="64" r="3.5" /><circle cx="320" cy="72" r="3.5" /><circle cx="300" cy="190" r="3.5" /><circle cx="320" cy="196" r="3.5" />
                   <circle cx="118" cy="72" r="2.5" /><circle cx="312" cy="72" r="2.5" /><circle cx="118" cy="196" r="2.5" /><circle cx="312" cy="196" r="2.5" />
                 </g>
-                <g stroke="#53d7c1" stroke-dasharray="2 4" opacity=".55">
+                <g stroke="#565650" stroke-dasharray="2 4" opacity=".55">
                   <path d="M130 20 V58 M320 20 V58" />
                 </g>
                 <text x="30" y="26" class="svg-label">16 KEYPOINTS / FRAME</text>
@@ -694,7 +643,7 @@
                     <h4>Result</h4>
                     <p>Produced a complete 270-frame dataset and a deployable keypoint model for automated rack metrology, with occlusion handled as an explicit "not visible" state instead of missing points.</p>
                   </div>
-                  <p class="case-note mono">STACK — CVAT · YOLOv8-pose · Python · Google Colab</p>
+                  <p class="case-note mono">Stack — CVAT · YOLOv8-pose · Python · Google Colab</p>
                 </div>
               </details>
             </div>
@@ -705,17 +654,17 @@
             <div class="project-visual">
               <svg viewBox="0 0 420 230" role="img" aria-label="Audio waveform converted to MFCC features and classified on a microcontroller">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
-                <path d="M42 116 q10 -38 20 0 t20 0 q10 -54 20 0 t20 0 q10 -26 20 0 t20 0 q10 -48 20 0 t20 0 q10 -18 20 0" fill="none" stroke="#53d7c1" stroke-width="1.6" />
+                <path d="M42 116 q10 -38 20 0 t20 0 q10 -54 20 0 t20 0 q10 -26 20 0 t20 0 q10 -48 20 0 t20 0 q10 -18 20 0" fill="none" stroke="#565650" stroke-width="1.6" />
                 <text x="40" y="58" class="svg-label">MIC / 16 kHz</text>
 
-                <rect x="148" y="88" width="54" height="56" rx="2" fill="rgba(83,215,193,.06)" stroke="rgba(83,215,193,.45)" />
-                <g stroke="rgba(83,215,193,.5)"><path d="M158 130v-18M166 130v-30M174 130v-24M182 130v-34M190 130v-20" /></g>
+                <rect x="148" y="88" width="54" height="56" rx="2" fill="rgba(60,60,55,.06)" stroke="rgba(60,60,55,.45)" />
+                <g stroke="rgba(60,60,55,.5)"><path d="M158 130v-18M166 130v-30M174 130v-24M182 130v-34M190 130v-20" /></g>
                 <text x="148" y="162" class="svg-label">MFCC</text>
 
                 <path d="M214 116 H242" class="pv-arrow" /><path d="M236 111 L242 116 L236 121" class="pv-arrow-head" />
 
-                <rect x="254" y="78" width="92" height="76" rx="3" fill="#0b1518" stroke="rgba(245,181,68,.55)" />
-                <g stroke="rgba(245,181,68,.6)" stroke-width="1">
+                <rect x="254" y="78" width="92" height="76" rx="3" fill="#f7f4ec" stroke="rgba(192,86,33,.55)" />
+                <g stroke="rgba(192,86,33,.6)" stroke-width="1">
                   <path d="M254 92h-8M254 106h-8M254 120h-8M254 134h-8M254 148h-8" />
                   <path d="M346 92h8M346 106h8M346 120h8M346 134h8M346 148h8" />
                 </g>
@@ -724,7 +673,7 @@
                 <text x="266" y="146" class="svg-label">31.2 KB</text>
 
                 <path d="M354 116 H380" class="pv-arrow" />
-                <g transform="translate(384 104)" stroke="#53d7c1" fill="none">
+                <g transform="translate(384 104)" stroke="#565650" fill="none">
                   <path d="M0 12h10l5-8 6 16 6-12 5 4h8" />
                 </g>
                 <text x="30" y="208" class="svg-label">ARDUINO NANO 33 BLE SENSE</text>
@@ -764,7 +713,7 @@
                     <h4>Result</h4>
                     <p>Real-time classification at roughly 6 ms per inference in a 31.2 KB model — small enough to coexist with the firmware on the device, with no cloud dependency.</p>
                   </div>
-                  <p class="case-note mono">STACK — TensorFlow Lite Micro · Arduino · C++ · Python</p>
+                  <p class="case-note mono">Stack — TensorFlow Lite Micro · Arduino · C++ · Python</p>
                 </div>
               </details>
             </div>
@@ -775,7 +724,7 @@
             <div class="project-visual">
               <svg viewBox="0 0 420 230" role="img" aria-label="Network packets passing through CNN and BiLSTM layers to an intrusion alert">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
-                <g fill="none" stroke="rgba(83,215,193,.55)">
+                <g fill="none" stroke="rgba(60,60,55,.55)">
                   <rect x="42" y="58" width="54" height="10" /><rect x="42" y="76" width="42" height="10" /><rect x="42" y="94" width="60" height="10" /><rect x="42" y="112" width="48" height="10" />
                 </g>
                 <text x="42" y="50" class="svg-label">NSL-KDD</text>
@@ -783,14 +732,14 @@
                 <path d="M110 96 H136" class="pv-arrow" /><path d="M130 91 L136 96 L130 101" class="pv-arrow-head" />
 
                 <g>
-                  <rect x="144" y="62" width="62" height="70" rx="3" fill="rgba(83,215,193,.05)" stroke="rgba(83,215,193,.45)" />
-                  <g stroke="rgba(83,215,193,.5)"><path d="M152 72h46M152 84h46M152 96h46M152 108h46M152 120h46" /></g>
+                  <rect x="144" y="62" width="62" height="70" rx="3" fill="rgba(60,60,55,.05)" stroke="rgba(60,60,55,.45)" />
+                  <g stroke="rgba(60,60,55,.5)"><path d="M152 72h46M152 84h46M152 96h46M152 108h46M152 120h46" /></g>
                   <text x="152" y="150" class="svg-label">CNN</text>
                 </g>
 
                 <path d="M214 96 H240" class="pv-arrow" /><path d="M234 91 L240 96 L234 101" class="pv-arrow-head" />
 
-                <g fill="none" stroke="rgba(245,181,68,.6)">
+                <g fill="none" stroke="rgba(192,86,33,.6)">
                   <rect x="248" y="66" width="54" height="24" rx="3" /><rect x="248" y="100" width="54" height="24" rx="3" />
                   <path d="M248 78h-6M302 78h6M248 112h-6M302 112h6" />
                   <path d="M256 78h38M256 112h38" stroke-dasharray="2 3" />
@@ -799,14 +748,14 @@
 
                 <path d="M310 96 H336" class="pv-arrow" /><path d="M330 91 L336 96 L330 101" class="pv-arrow-head" />
 
-                <g stroke="#53d7c1" fill="none">
+                <g stroke="#565650" fill="none">
                   <path d="M360 74 L382 84 V108 L360 120 L338 108 V84 Z" />
                   <path d="M350 96 l7 8 13-18" />
                 </g>
                 <text x="330" y="146" class="svg-label">ALERT</text>
 
-                <path d="M42 180 H160" stroke="rgba(245,181,68,.6)" stroke-width="1.4" />
-                <path d="M160 180 Q180 180 186 154 Q192 128 206 150" fill="none" stroke="rgba(245,181,68,.45)" stroke-dasharray="3 3" />
+                <path d="M42 180 H160" stroke="rgba(192,86,33,.6)" stroke-width="1.4" />
+                <path d="M160 180 Q180 180 186 154 Q192 128 206 150" fill="none" stroke="rgba(192,86,33,.45)" stroke-dasharray="3 3" />
                 <text x="42" y="202" class="svg-label">ROC / PR / CONFUSION MATRIX</text>
                 <text x="330" y="202" class="svg-label amber">THESIS</text>
               </svg>
@@ -844,7 +793,7 @@
                     <h4>Status</h4>
                     <p>Model and evaluation harness under active development. Results will be reported only after the full benchmark protocol is complete; no accuracy is claimed yet.</p>
                   </div>
-                  <p class="case-note mono">STACK — PyTorch · scikit-learn · pandas · Matplotlib · Seaborn</p>
+                  <p class="case-note mono">Stack — PyTorch · scikit-learn · pandas · Matplotlib · Seaborn</p>
                 </div>
               </details>
             </div>
@@ -855,17 +804,17 @@
             <div class="project-visual">
               <svg viewBox="0 0 420 230" role="img" aria-label="Flattened image pixels feeding a two-layer neural network with a binary output">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
-                <g stroke="rgba(83,215,193,.35)" fill="none">
+                <g stroke="rgba(60,60,55,.35)" fill="none">
                   <rect x="40" y="70" width="64" height="64" />
                   <path d="M56 70v64M72 70v64M88 70v64M40 86h64M40 102h64M40 118h64" />
                 </g>
                 <text x="40" y="60" class="svg-label">128 × 128 RGB</text>
 
-                <g stroke="rgba(83,215,193,.22)">
+                <g stroke="rgba(60,60,55,.22)">
                   <path d="M106 102 L168 84M106 102 L168 102M106 102 L168 120M106 102 L168 138" />
                   <path d="M106 110 L168 84M106 110 L168 102M106 110 L168 120M106 110 L168 138" />
                 </g>
-                <g fill="#53d7c1">
+                <g fill="#565650">
                   <circle cx="176" cy="82" r="3" /><circle cx="176" cy="100" r="3" /><circle cx="176" cy="118" r="3" /><circle cx="176" cy="136" r="3" />
                   <circle cx="190" cy="86" r="3" /><circle cx="190" cy="104" r="3" /><circle cx="190" cy="122" r="3" /><circle cx="190" cy="140" r="3" />
                   <circle cx="204" cy="82" r="3" /><circle cx="204" cy="100" r="3" /><circle cx="204" cy="118" r="3" /><circle cx="204" cy="136" r="3" />
@@ -873,15 +822,15 @@
                 </g>
                 <text x="168" y="60" class="svg-label">20 HIDDEN</text>
 
-                <g stroke="rgba(245,181,68,.3)">
+                <g stroke="rgba(192,86,33,.3)">
                   <path d="M226 82 L294 106M226 100 L294 106M226 118 L294 106M226 136 L294 106" />
                 </g>
-                <circle cx="302" cy="106" r="6" fill="rgba(245,181,68,.12)" stroke="#f5b544" />
+                <circle cx="302" cy="106" r="6" fill="rgba(192,86,33,.12)" stroke="#c05621" />
                 <text x="294" y="88" class="svg-label amber">SIGMOID</text>
                 <text x="336" y="110" class="svg-label">1 / 0</text>
 
                 <text x="40" y="168" class="svg-label">49,152 → 20 → 1</text>
-                <path d="M40 180 H380" stroke="rgba(148,163,184,.25)" stroke-dasharray="3 4" />
+                <path d="M40 180 H380" stroke="rgba(27,28,25,.25)" stroke-dasharray="3 4" />
                 <text x="40" y="202" class="svg-label amber">NUMPY · NO FRAMEWORK</text>
               </svg>
             </div>
@@ -918,7 +867,7 @@
                     <h4>Result</h4>
                     <p>Converged to 100% training and validation accuracy on the provided split by iteration 100. The report explicitly frames this as a small, controlled dataset — a demonstration of the mechanics, not evidence of real-world generalization.</p>
                   </div>
-                  <p class="case-note mono">STACK — NumPy · PIL · Matplotlib · custom backprop</p>
+                  <p class="case-note mono">Stack — NumPy · PIL · Matplotlib · custom backprop</p>
                 </div>
               </details>
             </div>
@@ -929,26 +878,26 @@
             <div class="project-visual">
               <svg viewBox="0 0 420 230" role="img" aria-label="Five-effect evaporator train with vapor cascade and improved steam economy">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
-                <g fill="rgba(83,215,193,.04)" stroke="rgba(83,215,193,.5)">
+                <g fill="rgba(60,60,55,.04)" stroke="rgba(60,60,55,.5)">
                   <rect x="46" y="78" width="44" height="58" rx="2" />
                   <rect x="112" y="78" width="44" height="58" rx="2" />
                   <rect x="178" y="78" width="44" height="58" rx="2" />
                   <rect x="244" y="78" width="44" height="58" rx="2" />
                   <rect x="310" y="78" width="44" height="58" rx="2" />
                 </g>
-                <g class="mono-small" fill="#8fa3b0" text-anchor="middle">
+                <g class="mono-small" fill="#8a887d" text-anchor="middle">
                   <text x="68" y="112">V1</text><text x="134" y="112">V2</text><text x="200" y="112">V3</text><text x="266" y="112">V4</text><text x="332" y="112">V5</text>
                 </g>
-                <g stroke="#f5b544" stroke-width="1.2" fill="none">
+                <g stroke="#c05621" stroke-width="1.2" fill="none">
                   <path d="M68 70 Q68 56 84 56 H118 Q134 56 134 70" />
                   <path d="M134 70 Q134 50 150 50 H184 Q200 50 200 70" />
                   <path d="M200 70 Q200 44 216 44 H250 Q266 44 266 70" />
                   <path d="M266 70 Q266 38 282 38 H316 Q332 38 332 70" />
                 </g>
-                <g fill="#f5b544"><circle cx="68" cy="56" r="2" /><circle cx="134" cy="50" r="2" /><circle cx="200" cy="44" r="2" /><circle cx="266" cy="38" r="2" /></g>
+                <g fill="#c05621"><circle cx="68" cy="56" r="2" /><circle cx="134" cy="50" r="2" /><circle cx="200" cy="44" r="2" /><circle cx="266" cy="38" r="2" /></g>
                 <text x="46" y="164" class="svg-label">V1 → V5 VAPOR CASCADE</text>
 
-                <path d="M46 190 H354" stroke="rgba(148,163,184,.25)" />
+                <path d="M46 190 H354" stroke="rgba(27,28,25,.25)" />
                 <text x="46" y="210" class="svg-label">STEAM ECONOMY</text>
                 <text x="250" y="210" class="svg-label amber">1.88 → 2.20</text>
               </svg>
@@ -986,7 +935,7 @@
                     <h4>Result</h4>
                     <p>A validated route from 1.88 to 2.20 kg water / kg steam and 44% → 38% steam on cane, with a techno-economic case for CAPEX, seasonal bagasse savings, and payback.</p>
                   </div>
-                  <p class="case-note mono">STACK — Thermodynamic modelling · mass/energy balances · techno-economic analysis</p>
+                  <p class="case-note mono">Stack — Thermodynamic modelling · mass/energy balances · techno-economic analysis</p>
                 </div>
               </details>
             </div>
@@ -998,21 +947,21 @@
               <svg viewBox="0 0 420 230" role="img" aria-label="Conveyor belt with pulleys and finite element stress analysis">
                 <g class="pv-grid"><path d="M30 40H390M30 90H390M30 140H390M30 190H390" /></g>
                 <g fill="none">
-                  <path d="M108 96 H300 A28 28 0 0 1 300 152 H108 A28 28 0 0 1 108 96 Z" stroke="rgba(83,215,193,.5)" stroke-width="2" />
-                  <circle cx="108" cy="124" r="26" stroke="rgba(83,215,193,.65)" />
-                  <circle cx="300" cy="124" r="26" stroke="rgba(83,215,193,.65)" />
-                  <circle cx="108" cy="124" r="4" fill="rgba(83,215,193,.5)" />
-                  <circle cx="300" cy="124" r="4" fill="rgba(83,215,193,.5)" />
-                  <path d="M108 96 l26 0 M108 152 l26 0 M300 96 l-26 0 M300 152 l-26 0" stroke="rgba(83,215,193,.3)" stroke-dasharray="2 3" />
+                  <path d="M108 96 H300 A28 28 0 0 1 300 152 H108 A28 28 0 0 1 108 96 Z" stroke="rgba(60,60,55,.5)" stroke-width="2" />
+                  <circle cx="108" cy="124" r="26" stroke="rgba(60,60,55,.65)" />
+                  <circle cx="300" cy="124" r="26" stroke="rgba(60,60,55,.65)" />
+                  <circle cx="108" cy="124" r="4" fill="rgba(60,60,55,.5)" />
+                  <circle cx="300" cy="124" r="4" fill="rgba(60,60,55,.5)" />
+                  <path d="M108 96 l26 0 M108 152 l26 0 M300 96 l-26 0 M300 152 l-26 0" stroke="rgba(60,60,55,.3)" stroke-dasharray="2 3" />
                 </g>
-                <g fill="rgba(245,181,68,.25)" stroke="rgba(245,181,68,.7)">
+                <g fill="rgba(192,86,33,.25)" stroke="rgba(192,86,33,.7)">
                   <rect x="160" y="112" width="34" height="24" />
                   <rect x="214" y="112" width="34" height="24" />
                 </g>
                 <text x="56" y="72" class="svg-label">FEA / FATIGUE</text>
                 <text x="286" y="72" class="svg-label amber">$1k / hr</text>
                 <text x="56" y="200" class="svg-label">DAYS → HOURS DOWNTIME</text>
-                <path d="M108 168 H340" stroke="rgba(148,163,184,.25)" stroke-dasharray="3 4" />
+                <path d="M108 168 H340" stroke="rgba(27,28,25,.25)" stroke-dasharray="3 4" />
               </svg>
             </div>
             <div class="project-body">
@@ -1048,7 +997,7 @@
                     <h4>Result</h4>
                     <p>Failure recovery dropped from days to hours, avoiding an estimated $1,000 per hour in lost production. The client received a prioritized spare-parts strategy instead of a single redesigned part.</p>
                   </div>
-                  <p class="case-note mono">STACK — SolidWorks · FEA · BOM · risk analysis</p>
+                  <p class="case-note mono">Stack — SolidWorks · FEA · BOM · risk analysis</p>
                 </div>
               </details>
             </div>
@@ -1073,7 +1022,7 @@
           <div class="research-main">
             <article class="research-item reveal">
               <div class="research-top">
-                <span class="mono">THESIS / 2025 — PRESENT</span>
+                <span class="mono">Thesis / 2025 — present</span>
                 <span class="badge badge-live">In progress</span>
               </div>
               <h3>Lightweight intrusion detection for edge networks</h3>
@@ -1140,7 +1089,7 @@
 
           <aside class="research-side reveal">
             <div class="side-card">
-              <p class="mono">TINYML SURVEY</p>
+              <p class="mono">TinyML survey</p>
               <h3>Edge vision security: 10-study synthesis</h3>
               <p>
                 A structured comparison of TinyML surveillance and intrusion-detection papers across
@@ -1157,7 +1106,7 @@
             </div>
 
             <div class="side-card side-accent">
-              <p class="mono">RESEARCH FOCUS</p>
+              <p class="mono">Research focus</p>
               <h3>Generative design should be buildable.</h3>
               <p>
                 The open problem is not producing geometry — it is producing geometry that is
@@ -1172,7 +1121,7 @@
         <div class="github-block reveal">
           <div class="github-head">
             <div>
-              <p class="mono">OPEN SOURCE</p>
+              <p class="mono">Open source</p>
               <h3>github.com/kash117117</h3>
             </div>
             <a class="btn btn-ghost btn-sm" href="https://github.com/kash117117/" target="_blank" rel="noopener">View profile ↗</a>
@@ -1229,7 +1178,7 @@
         </div>
 
         <div class="awards reveal">
-          <h3 class="awards-title mono">SELECTED RECOGNITION</h3>
+          <h3 class="awards-title mono">Selected recognition</h3>
           <ul>
             <li><span>2022</span><p><strong>Department Excellence Award</strong> — PepsiCo AMESA CEO, for utility-system engineering.</p></li>
             <li><span>2019</span><p><strong>Dean's List</strong> — Penn State, four semesters; graduation stole as Director of Logistics, ASME Chapter.</p></li>
@@ -1246,7 +1195,7 @@
       <div class="wrap">
         <div class="contact-inner reveal">
           <div>
-            <p class="mono section-kicker">07 / CONTACT</p>
+            <p class="mono section-kicker">07 / Contact</p>
             <h2>Have a hard engineering problem?</h2>
             <p class="contact-lede">I'm interested in work where physical constraints, data, and intelligent systems meet — from manufacturing R&amp;D to applied machine learning.</p>
           </div>
